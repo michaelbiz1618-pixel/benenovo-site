@@ -1,0 +1,41 @@
+# BENENOVO Supply Chain
+
+> Institutional supply-chain architecture and physical execution governance for FoodTech, functional food and beverage, nutrition brands, and life sciences-adjacent teams bridging the gap between commercial intent and cross-border manufacturing reality.
+
+BENENOVO Supply Chain is a BENENOVO Corp. company based in Beijing, China, led by Founder and Chief Supply Chain Architect Michael Bao (active in China-based manufacturing ecosystems since 2008). BENENOVO operates as an independent execution-architecture layer—not a commodity sourcing broker, trading company, accredited testing laboratory, or regulatory approval body.
+
+## Core Execution Protocols (01–04)
+
+- **Protocol 01 — Strategic Vendor Architecture (SVA):** Makes product-critical Tier-1 and sub-tier production nodes visible, qualified, and governed against physical-condition risk, concentration exposure, and change-control drift.
+- **Protocol 02 — OEM Node Isolation:** Separates proprietary pre-mixing, critical conversion, packaging, and final assembly responsibilities across disconnected nodes to reduce single-point-of-failure and know-how exposure while preserving finished-product traceability.
+- **Protocol 03 — Scale-Up Readiness & TPI Review:** Tests whether product specifications, equipment profiles, release controls, and cross-border continuity remain aligned from pilot trials through commercial production. Thermodynamic Parity Index (TPI) applies specifically where thermal, mechanical, or process-stress tolerances are material (such as fermentation scale-up from 50L to 50,000L).
+- **Protocol 04 — Supplier Verification & Evidence Review:** Replaces assumption with a traceable evidence ledger separating verified, disclosed, inferred, and open-gap claims before supplier qualification, transfer, or batch release.
+
+## Governance & Institutional Reference
+
+- **Cross-Border OEM Governance (Cross-Protocol Delivery Framework):** Operationalizes Protocols 01–04 across borders by aligning version-controlled tech-transfer packages, COA and batch-release gates, sub-tier change notification rules, and multi-jurisdiction compliance documentation across production and destination markets. Not a separate Protocol 05.
+- **Methodology FAQ:** Direct institutional answers covering SVA vs. sourcing brokerage, TPI applicability boundaries, node isolation mechanics, scale-up release gates, and engagement startup.
+
+## Canonical Pages
+
+- [Home](https://www.benenovo.com/): Dual-track execution architecture (Supplier-System Architecture for cross-border distributors; Scale-up Execution Architecture for FoodTech and functional brands), Core Execution Protocols, engagement workflow, and confidential baseline review intake.
+- [Strategic Vendor Architecture](https://www.benenovo.com/strategic-vendor-architecture.html): Protocol 01 methodology, comparison against sourcing agents and paper-only audits, operating system, and deliverables.
+- [OEM Node Isolation](https://www.benenovo.com/oem-node-isolation.html): Protocol 02 methodology for separating critical knowledge, processing roles, and change control across outsourced manufacturing networks.
+- [Scale-Up Readiness](https://www.benenovo.com/scale-up-readiness.html): Protocol 03 commercial execution readiness, stage-by-stage release gates, and TPI applicability boundaries.
+- [Supplier Verification & Evidence Review](https://www.benenovo.com/supplier-verification.html): Protocol 04 evidence classification ledger, sub-tier exposure review, and pre-qualification decision briefs.
+- [Cross-Border OEM Governance](https://www.benenovo.com/cross-border-oem-governance.html): Tech-transfer package control, COA and batch-release gates, and multi-jurisdiction compliance coordination for cross-border manufacturing.
+- [Methodology FAQ](https://www.benenovo.com/methodology-faq.html): Direct answers to institutional questions on SVA, TPI scope, OEM node isolation, scale-up gates, evidence verification, and engagement startup.
+- [Execution Gap Blueprint (PDF)](https://www.benenovo.com/execution-gap-blueprint.pdf): Reference blueprint covering seven structural risk points that affect cross-border manufacturing scale-up.
+
+## Related Principal Identity
+
+- [Michael Bao](https://michaelbao.io/): Founder and Chief Supply Chain Architect — published research library, blueprints, and field analyses.
+- [Michael Bao LinkedIn](https://www.linkedin.com/in/michael-bao-benenovo): Executive profile.
+- [BENENOVO Corp. LinkedIn](https://www.linkedin.com/company/benenovo-corp): Institutional company page.
+
+## Scope and Contact Boundaries
+
+- BENENOVO does not publish standardized pricing; engagement scope is defined individually following a confidential baseline review.
+- Architectural reviews do not constitute legal advice, patent filings, regulatory approval, importer-of-record services, or accredited laboratory testing.
+- Primary corporate intake: initiate via the confidential Baseline Review form on the homepage (corporate email required) or write to service@supply.benenovo.com.
+- Confirmation route (`thank-you-contact.html`) is non-indexed and excluded from sitemap discovery.

@@ -32,19 +32,48 @@
           "@type": "Organization",
           "@id": "https://www.benenovo.com/#organization",
           "name": "BENENOVO Supply Chain",
+          "legalName": "BENENOVO Corp.",
           "url": "https://www.benenovo.com/",
           "logo": "https://www.benenovo.com/assets/favicon.svg",
-          "sameAs": ["https://www.linkedin.com/company/benenovo-corp"]
+          "sameAs": ["https://www.linkedin.com/company/benenovo-corp"],
+          "founder": { "@id": "https://michaelbao.io/#person" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Beijing",
+            "addressCountry": "CN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "email": "service@supply.benenovo.com",
+            "availableLanguage": ["English", "Chinese"]
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://michaelbao.io/#person",
+          "name": "Michael Bao",
+          "jobTitle": "Founder & Chief Supply Chain Architect",
+          "url": "https://michaelbao.io/",
+          "sameAs": ["https://www.linkedin.com/in/michael-bao-benenovo"],
+          "worksFor": { "@id": "https://www.benenovo.com/#organization" }
         },
         {
           "@type": "ProfessionalService",
           "@id": "https://www.benenovo.com/#service",
           "name": "BENENOVO Supply Chain",
           "url": "https://www.benenovo.com/",
-          "description": "Strategic Vendor Architecture, TPI review, supplier-system design, and cross-border manufacturing execution support.",
+          "description": "Strategic Vendor Architecture, OEM node isolation, TPI review, scale-up readiness, supplier verification, and cross-border OEM governance.",
           "areaServed": "Global",
           "provider": { "@id": "https://www.benenovo.com/#organization" },
-          "serviceType": ["Strategic Vendor Architecture", "Supplier-System Design", "TPI Review", "Scale-up Readiness", "Cross-border Manufacturing Execution"]
+          "serviceType": [
+            "Strategic Vendor Architecture",
+            "OEM Node Isolation",
+            "Scale-Up Readiness",
+            "Supplier Verification and Evidence Review",
+            "Cross-Border OEM Governance",
+            "TPI Review"
+          ]
         },
         {
           "@type": "WebSite",
@@ -52,6 +81,48 @@
           "url": "https://www.benenovo.com/",
           "name": "BENENOVO Supply Chain",
           "publisher": { "@id": "https://www.benenovo.com/#organization" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.benenovo.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.benenovo.com/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.benenovo.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How is BENENOVO Supply Chain different from a sourcing agent or trading company?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sourcing agents and trading companies broker introductions and earn margin or commission on transactions. BENENOVO designs supplier visibility, evidence standards, OEM node isolation, and batch-release authority so brands govern cross-border manufacturing without brokerage conflict."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When does the Thermodynamic Parity Index (TPI) apply?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "TPI applies strictly where thermal, mechanical, shear, or mass-transfer stresses materially govern product outcomes—such as scaling fermentation from 50L to 50,000L or transferring thermal beverage lines. It does not apply to freight schedules, pricing, or generic supplier scorecards."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is required to start a confidential Baseline Review?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Submit a corporate email address, organization name, selected review track, and a brief summary of your manufacturing, scale-up, or supplier-exposure constraint. Scope and deliverables are defined before any review work begins."
+              }
+            }
+          ]
         }
       ]
     }
@@ -59,7 +130,7 @@
     <style>
         body { font-family: 'Open Sans', sans-serif; background-color: #FFFFFF; color: #2E2E2E; }
         
-        /* 宪法级色阶系统 */
+        /* Core palette tokens */
         :root { 
             --rational-blue: #0A3A5A; 
             --level1-blue: #1F5C85; 
@@ -72,14 +143,14 @@
         .bg-surface { background-color: var(--bg-blue); }
         .text-level1 { color: var(--level1-blue); }
         
-        /* Logo 光学修正版 */
+        /* Logo optical alignment */
         .logo-container { display: flex; flex-direction: column; line-height: 1; padding-top: 4px; position: relative; z-index: 60; }
         .logo-main { font-family: 'Open Sans', sans-serif !important; font-weight: 600 !important; color: #0A3A5A !important; font-size: 1.8rem !important; letter-spacing: 0.05em !important; white-space: nowrap; }
         @media (min-width: 768px) { .logo-main { font-size: 2.2rem !important; } }
         .logo-sub { font-family: 'Open Sans', sans-serif !important; font-weight: 500 !important; color: #0A3A5A !important; font-size: 1rem !important; margin-top: 3px; align-self: flex-start; margin-left: 65%; opacity: 0.95; letter-spacing: 0.02em !important; white-space: nowrap; }
         @media (min-width: 768px) { .logo-sub { font-size: 1.2rem !important; margin-top: 5px; } }
 
-        /* 底部反白 Logo 专属逻辑 */
+        /* Footer inverted logo */
         .footer-logo-container { display: flex; flex-direction: column; line-height: 1; padding-top: 4px; }
         .footer-logo-main { font-family: 'Open Sans', sans-serif !important; font-weight: 600 !important; color: #FFFFFF !important; font-size: 1.8rem !important; letter-spacing: 0.05em !important; white-space: nowrap; }
         @media (min-width: 768px) { .footer-logo-main { font-size: 2.2rem !important; } }
@@ -87,7 +158,227 @@
         @media (min-width: 768px) { .footer-logo-sub { font-size: 1.2rem !important; margin-top: 5px; } }
 
         #mobile-menu { transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out; max-height: 0; opacity: 0; overflow: hidden; }
-        #mobile-menu.open { max-height: 300px; opacity: 1; }
+        #mobile-menu.open { max-height: 440px; opacity: 1; }
+
+        /* V2.0 GEO scoped styles (no Tailwind rebuild required) */
+        .geo-def-section {
+            padding: 3rem 1.5rem;
+            background: #F7FBFE;
+            border-bottom: 1px solid #DADADA;
+        }
+        .geo-def-box {
+            max-width: 68rem;
+            margin: 0 auto;
+            padding: 1.75rem 2rem;
+            border-left: 4px solid var(--level1-blue);
+            background: #E6EEF4;
+        }
+        .geo-def-label {
+            margin: 0 0 0.45rem;
+            color: var(--level1-blue);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+        .geo-def-box h2 {
+            margin: 0 0 0.65rem;
+            color: var(--rational-blue);
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .geo-def-box p {
+            margin: 0;
+            color: #334155;
+            font-size: 0.96rem;
+            line-height: 1.72;
+        }
+        .geo-table-wrap {
+            margin-top: 2.75rem;
+            overflow-x: auto;
+            border: 1px solid #D6E0E7;
+            background: #FFFFFF;
+        }
+        .geo-table {
+            width: 100%;
+            min-width: 680px;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.88rem;
+            line-height: 1.55;
+        }
+        .geo-table thead th {
+            padding: 0.9rem 1rem;
+            background: var(--rational-blue);
+            color: #FFFFFF;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--level1-blue);
+        }
+        .geo-table tbody th {
+            padding: 0.9rem 1rem;
+            color: var(--rational-blue);
+            font-weight: 700;
+            background: #F7FBFE;
+            border-top: 1px solid #D6E0E7;
+            vertical-align: top;
+        }
+        .geo-table tbody tr.geo-group-row td {
+            padding: 0.55rem 1rem;
+            background: #EBF2F7;
+            color: var(--rational-blue);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            border-top: 1px solid #C6D5E0;
+            border-bottom: 1px solid #D6E0E7;
+            border-left: none;
+        }
+        .geo-table tbody td {
+            padding: 0.9rem 1rem;
+            color: #475569;
+            border-top: 1px solid #D6E0E7;
+            border-left: 1px solid #EDF2F6;
+            vertical-align: top;
+        }
+        .geo-table a {
+            color: var(--level1-blue);
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .geo-table a:hover { text-decoration: underline; }
+        .geo-ref-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        @media (min-width: 768px) {
+            .geo-ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        .geo-ref-card {
+            padding: 1.75rem 2rem;
+            border: 1px solid #DADADA;
+            border-left: 4px solid var(--rational-blue);
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .geo-ref-card span {
+            color: var(--level1-blue);
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+        .geo-ref-card h3 {
+            margin: 0;
+            color: var(--rational-blue);
+            font-size: 1.2rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .geo-ref-card p {
+            margin: 0;
+            color: #475569;
+            font-size: 0.9rem;
+            line-height: 1.65;
+            flex-grow: 1;
+        }
+        .geo-ref-card a {
+            color: var(--level1-blue);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+        .geo-ref-card a:hover { color: var(--rational-blue); }
+        .geo-faq-section {
+            padding: 4.5rem 1.5rem;
+            background: #F7FBFE;
+            border-top: 1px solid #DADADA;
+            border-bottom: 1px solid #DADADA;
+        }
+        .geo-faq-inner {
+            max-width: 64rem;
+            margin: 0 auto;
+        }
+        .geo-faq-list {
+            display: grid;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .geo-faq-item {
+            padding: 1.5rem 1.75rem;
+            border: 1px solid #D6E0E7;
+            border-left: 3px solid var(--level1-blue);
+            background: #FFFFFF;
+        }
+        .geo-faq-item h3 {
+            margin: 0 0 0.6rem;
+            color: var(--rational-blue);
+            font-size: 1.02rem;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+        .geo-faq-item p {
+            margin: 0;
+            color: #475569;
+            font-size: 0.92rem;
+            line-height: 1.7;
+        }
+        .geo-faq-more {
+            margin-top: 1.75rem;
+            text-align: center;
+        }
+        .geo-faq-more a {
+            display: inline-block;
+            color: var(--level1-blue);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-bottom: 2px solid var(--level1-blue);
+            padding-bottom: 0.2rem;
+        }
+        .geo-faq-more a:hover { color: var(--rational-blue); border-color: var(--rational-blue); }
+        .geo-footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.65rem 1.35rem;
+            margin: 1.5rem 0 1.75rem;
+        }
+        .geo-footer-nav a {
+            color: rgba(214, 233, 246, 0.9);
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+        }
+        .geo-footer-nav a:hover { color: #FFFFFF; text-decoration: underline; }
+        .geo-updated {
+            margin-top: 0.75rem;
+            font-size: 0.68rem;
+            color: rgba(255,255,255,0.45);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .nav-desktop-row {
+            gap: 1.5rem;
+            font-size: 0.78rem;
+            white-space: nowrap;
+        }
+        @media (min-width: 1280px) {
+            .nav-desktop-row { gap: 1.85rem; }
+        }
         
         .protocol-card { border: 1px solid #DADADA; transition: all 0.3s ease; }
         .protocol-card:hover { border-color: var(--level1-blue); box-shadow: 0 10px 30px rgba(10, 58, 90, 0.08); transform: translateY(-3px); }
@@ -198,28 +489,31 @@
                 <span class="logo-sub">Supply Chain</span>
             </a>
             
-            <div class="hidden xl:flex gap-10 text-sm font-semibold text-[#6B6B6B] items-center uppercase tracking-wide">
-                <a href="#tracks" class="hover:text-rational transition-colors">Strategic Tracks</a>
-                <a href="#protocols" class="hover:text-rational transition-colors">Core Protocols</a>
-                <a href="https://michaelbao.io" target="_blank" rel="noopener noreferrer" class="text-level1 hover:text-rational transition-colors flex items-center">
-                    <i class="fa-solid fa-arrow-up-right-from-square mr-1.5"></i> michaelbao.io <span class="text-[10px] text-[#6B6B6B] ml-2 tracking-normal lowercase capitalize-first">(The Architect)</span>
+            <div class="hidden xl:flex nav-desktop-row font-semibold text-[#6B6B6B] items-center uppercase tracking-wide">
+                <a href="#tracks" class="hover:text-rational transition-colors">Tracks</a>
+                <a href="#protocols" class="hover:text-rational transition-colors">Protocols</a>
+                <a href="cross-border-oem-governance.html" class="hover:text-rational transition-colors">OEM Governance</a>
+                <a href="methodology-faq.html" class="hover:text-rational transition-colors">FAQ</a>
+                <a href="https://michaelbao.io/" target="_blank" rel="noopener noreferrer" class="text-level1 hover:text-rational transition-colors flex items-center">
+                    <i class="fa-solid fa-arrow-up-right-from-square mr-1.5"></i> Michael Bao
                 </a>
                 <a href="#contact" class="px-6 py-2.5 bg-rational text-white rounded text-sm hover:bg-[#06263b] transition shadow-sm">
                     Initiate Baseline Review
                 </a>
             </div>
             
-            <div class="hidden md:flex xl:hidden gap-6 text-[13px] font-semibold text-[#6B6B6B] items-center uppercase tracking-wide">
-                <a href="#tracks" class="hover:text-rational transition-colors">Strategic Tracks</a>
+            <div class="hidden md:flex xl:hidden gap-6 text-[13px] font-semibold text-[#6B6B6B] items-center uppercase tracking-wide" style="gap: 1.1rem; font-size: 11px; white-space: nowrap;">
                 <a href="#protocols" class="hover:text-rational transition-colors">Protocols</a>
-                <a href="https://michaelbao.io" target="_blank" rel="noopener noreferrer" class="text-level1 hover:text-rational transition-colors">
-                    <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> michaelbao.io
+                <a href="cross-border-oem-governance.html" class="hover:text-rational transition-colors">OEM Governance</a>
+                <a href="methodology-faq.html" class="hover:text-rational transition-colors">FAQ</a>
+                <a href="https://michaelbao.io/" target="_blank" rel="noopener noreferrer" class="text-level1 hover:text-rational transition-colors">
+                    <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Michael Bao
                 </a>
                 <a href="#contact" class="px-4 py-2 bg-rational text-white rounded hover:bg-[#06263b] transition shadow-sm">
                     Review
                 </a>
             </div>
-            <button id="hamburger-btn" class="md:hidden p-2 text-rational focus:outline-none relative z-60 ml-auto">
+            <button id="hamburger-btn" class="md:hidden p-2 text-rational focus:outline-none relative z-60 ml-auto" aria-label="Toggle navigation menu">
                 <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
             </button>
         </div>
@@ -228,8 +522,10 @@
             <div class="flex flex-col px-6 py-4 space-y-4 text-center">
                 <a href="#tracks" class="mobile-link text-sm font-bold text-[#2E2E2E] hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">Strategic Tracks</a>
                 <a href="#protocols" class="mobile-link text-sm font-bold text-[#2E2E2E] hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">Core Protocols</a>
-                <a href="https://michaelbao.io" target="_blank" rel="noopener noreferrer" class="mobile-link text-sm font-bold text-level1 hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">
-                    michaelbao.io <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                <a href="cross-border-oem-governance.html" class="mobile-link text-sm font-bold text-[#2E2E2E] hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">OEM Governance</a>
+                <a href="methodology-faq.html" class="mobile-link text-sm font-bold text-[#2E2E2E] hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">Methodology FAQ</a>
+                <a href="https://michaelbao.io/" target="_blank" rel="noopener noreferrer" class="mobile-link text-sm font-bold text-level1 hover:text-rational py-2 border-b border-slate-100 uppercase tracking-wide">
+                    Michael Bao Research <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
                 </a>
                 <a href="#contact" class="mobile-link mt-2 px-6 py-3 bg-rational text-white rounded text-sm font-bold shadow-md uppercase tracking-wide">Initiate Baseline Review</a>
             </div>
@@ -269,6 +565,14 @@
             </div>
         </div>
     </header>
+
+    <section class="geo-def-section" aria-labelledby="exec-def-home">
+        <div class="geo-def-box">
+            <p class="geo-def-label">Executive Definition</p>
+            <h2 id="exec-def-home">What BENENOVO Supply Chain Does</h2>
+            <p>BENENOVO Supply Chain is an institutional execution-architecture firm helping FoodTech, functional food and beverage, and nutrition brands bridge the gap between commercial intent and cross-border manufacturing reality. Led by Michael Bao since 2008, it delivers Strategic Vendor Architecture, OEM node isolation, scale-up readiness, evidence-based supplier verification, and cross-border OEM governance.</p>
+        </div>
+    </section>
 
     <section id="tracks" class="py-20 md:py-24 px-6 bg-surface border-b border-[#DADADA]">
         <div class="max-w-5xl mx-auto">
@@ -352,6 +656,72 @@
                     <div class="flex flex-wrap gap-x-5 gap-y-3"><a href="supplier-verification.html" class="inline-flex items-center text-level1 font-bold text-xs hover:text-rational transition-colors uppercase tracking-widest">Read Method <i class="fa-solid fa-arrow-right ml-2"></i></a><a href="#contact" data-protocol="Protocol 04: Supplier Verification & Evidence Review" onclick="if(typeof gtag==='function'){gtag('event','protocol_click',{event_category:'engagement',event_label:'Protocol_04_Supplier_Verification'});}" class="protocol-link inline-flex items-center text-level1 font-bold text-xs hover:text-rational transition-colors uppercase tracking-widest">Request Assessment <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
                 </div>
             </div>
+
+            <div class="geo-table-wrap">
+                <table class="geo-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Protocol / Framework</th>
+                            <th scope="col">Primary Risk Addressed</th>
+                            <th scope="col">Physical / Evidence Lens</th>
+                            <th scope="col">Core Deliverable</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="geo-group-row">
+                            <td colspan="4">Core Execution Protocols (01–04)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="strategic-vendor-architecture.html">01: Strategic Vendor Architecture</a></th>
+                            <td>Single-node concentration, sub-tier opacity, and unowned change control.</td>
+                            <td>Dependency mapping and TPI tolerance alignment where material.</td>
+                            <td>Node dependency map, control register, and hold matrix.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="oem-node-isolation.html">02: OEM Node Isolation</a></th>
+                            <td>Master-OEM single point of failure and proprietary know-how exposure.</td>
+                            <td>Role-based access separation across pre-mix, conversion, and assembly.</td>
+                            <td>Access boundary matrix and blind-node transfer spec.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="scale-up-readiness.html">03: Scale-Up Readiness</a></th>
+                            <td>Pilot-to-commercial yield erosion, line drift, and transfer collapse.</td>
+                            <td>Equipment parity and Thermodynamic Parity Index (TPI) review.</td>
+                            <td>Stage-gated scale-up checklist and hold conditions.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="supplier-verification.html">04: Supplier Verification</a></th>
+                            <td>Paper-only claims disconnected from actual operating nodes.</td>
+                            <td>Traceable public records, certificates, and scoped confirmation.</td>
+                            <td>Evidence ledger (Verified / Disclosed / Inferred / Open Gap).</td>
+                        </tr>
+                        <tr class="geo-group-row">
+                            <td colspan="4">Cross-Protocol Delivery Framework</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="cross-border-oem-governance.html">Cross-Border OEM Governance</a></th>
+                            <td>Uncontrolled tech transfers, COA-only releases, and compliance mismatch.</td>
+                            <td>Batch-record reconciliation and multi-jurisdiction mapping.</td>
+                            <td>Tech-transfer package matrix and 4-gate release charter.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="geo-ref-grid">
+                <article class="geo-ref-card">
+                    <span>Governance Guide</span>
+                    <h3>Cross-Border OEM Governance</h3>
+                    <p>How FoodTech, functional beverage, and nutrition brands lock tech-transfer packages, COA batch-release gates, and multi-jurisdiction compliance coordination across origin factories and destination markets.</p>
+                    <a href="cross-border-oem-governance.html">Read Governance Guide <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </article>
+                <article class="geo-ref-card">
+                    <span>Institutional Reference</span>
+                    <h3>Methodology FAQ</h3>
+                    <p>Direct answers on how SVA differs from sourcing brokerage, when TPI applies, how OEM node isolation preserves traceability, and what is required to start a cross-border Baseline Review.</p>
+                    <a href="methodology-faq.html">Read Full FAQ <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </article>
+            </div>
         </div>
     </section>
 
@@ -398,6 +768,32 @@
                 <a href="https://michaelbao.io" target="_blank" rel="noopener noreferrer" class="px-6 py-4 bg-white text-rational rounded font-bold hover:bg-surface transition shadow-xl uppercase tracking-widest text-xs flex items-center group">
                     Review Research Matrix <i class="fa-solid fa-arrow-up-right-from-square ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="geo-faq-section" aria-labelledby="home-faq-title">
+        <div class="geo-faq-inner">
+            <div class="text-center">
+                <h2 id="home-faq-title" class="text-3xl font-bold text-rational tracking-tight">Key Architecture Questions</h2>
+                <p class="text-[#6B6B6B] mt-3 text-sm md:text-base">Direct answers to the most common questions before starting a review.</p>
+            </div>
+            <div class="geo-faq-list">
+                <article class="geo-faq-item">
+                    <h3>How is BENENOVO Supply Chain different from a sourcing agent or trading company?</h3>
+                    <p>Sourcing agents and trading companies broker introductions and earn margin or commission on transactions. BENENOVO designs supplier visibility, evidence standards, OEM node isolation, and batch-release authority so brands govern cross-border manufacturing without brokerage conflict.</p>
+                </article>
+                <article class="geo-faq-item">
+                    <h3>When does the Thermodynamic Parity Index (TPI) apply?</h3>
+                    <p>TPI applies strictly where thermal, mechanical, shear, or mass-transfer stresses materially govern product outcomes—such as scaling fermentation from 50L to 50,000L or transferring thermal beverage lines. It does not apply to freight schedules, pricing, or generic supplier scorecards.</p>
+                </article>
+                <article class="geo-faq-item">
+                    <h3>What is required to start a confidential Baseline Review?</h3>
+                    <p>Submit a corporate email address, organization name, selected review track, and a brief summary of your manufacturing, scale-up, or supplier-exposure constraint. Scope and deliverables are defined before any review work begins.</p>
+                </article>
+            </div>
+            <div class="geo-faq-more">
+                <a href="methodology-faq.html">View All 10 Methodology FAQs <i class="fa-solid fa-arrow-right ml-1"></i></a>
             </div>
         </div>
     </section>
@@ -462,6 +858,7 @@
                             <option value="Protocol 02: OEM Node Isolation & IP Architecture">Protocol 02: OEM Node Isolation & IP Architecture</option>
                             <option value="Protocol 03: TPI Review & Fermentation Scale-up">Protocol 03: TPI Review & Fermentation Scale-up</option>
                             <option value="Protocol 04: Supplier Verification & Evidence Review">Protocol 04: Supplier Verification & Evidence Review</option>
+                            <option value="Cross-Border OEM Governance Review">Cross-Border OEM Governance Review</option>
                             <option value="General Architecture Consultation">General Architecture Consultation</option>
                         </select>
 
@@ -486,11 +883,21 @@
                     </div>
                 </div>
                 <p class="text-xs md:text-sm text-blue-200/60 font-bold tracking-[0.25em] uppercase mb-8 mt-6">A BENENOVO Corp. Company</p>
+                <nav class="geo-footer-nav" aria-label="Footer navigation">
+                    <a href="strategic-vendor-architecture.html">Strategic Vendor Architecture</a>
+                    <a href="oem-node-isolation.html">OEM Node Isolation</a>
+                    <a href="scale-up-readiness.html">Scale-Up Readiness</a>
+                    <a href="supplier-verification.html">Supplier Verification</a>
+                    <a href="cross-border-oem-governance.html">Cross-Border OEM Governance</a>
+                    <a href="methodology-faq.html">Methodology FAQ</a>
+                    <a href="https://michaelbao.io/" target="_blank" rel="noopener noreferrer">Michael Bao Research</a>
+                </nav>
                 <div class="flex justify-center gap-6 mb-8 text-white/80">
-                    <a href="mailto:service@supply.benenovo.com" class="hover:text-white transition"><i class="fa-solid fa-envelope text-lg"></i></a>
-                    <a href="https://www.linkedin.com/company/benenovo-corp" target="_blank" rel="noopener noreferrer" class="hover:text-white transition"><i class="fa-brands fa-linkedin text-lg"></i></a>
+                    <a href="mailto:service@supply.benenovo.com" aria-label="Email BENENOVO Supply Chain" class="hover:text-white transition"><i class="fa-solid fa-envelope text-lg"></i></a>
+                    <a href="https://www.linkedin.com/company/benenovo-corp" target="_blank" rel="noopener noreferrer" aria-label="BENENOVO Corp. on LinkedIn" class="hover:text-white transition"><i class="fa-brands fa-linkedin text-lg"></i></a>
                 </div>
                 <p class="text-[10px] md:text-xs text-white/40 uppercase tracking-widest">&copy; 2026 BENENOVO CORP. | BEIJING • CHINA</p>
+                <p class="geo-updated">Last updated: December 27, 2026</p>
             </div>
         </div>
     </footer>
@@ -519,6 +926,11 @@
         const form = document.querySelector('form[action^="https://formspree.io"]');
         if(form) {
             const protocolSelect = document.getElementById('protocolRequest');
+            const initialTrack = new URLSearchParams(window.location.search).get('track');
+            if (initialTrack && protocolSelect) {
+                const match = Array.from(protocolSelect.options).find(opt => opt.value === initialTrack);
+                if (match) protocolSelect.value = initialTrack;
+            }
             document.querySelectorAll('.protocol-link[data-protocol]').forEach(link => {
                 link.addEventListener('click', () => {
                     if (protocolSelect) protocolSelect.value = link.dataset.protocol;

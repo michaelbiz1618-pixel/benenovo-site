@@ -1,10 +1,25 @@
+# BENENOVO Supply Chain crawler policy
+# Search retrieval crawlers are permitted; model training (GPTBot) is separated and disallowed.
+# Structured AI summary: https://www.benenovo.com/llms.txt
+
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Disallow: /
-
+# Explicitly allow AI search retrieval and citation crawlers
 User-agent: OAI-SearchBot
 Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Disallow model training crawler (training vs. search retrieval separation)
+User-agent: GPTBot
+Disallow: /
 
 Sitemap: https://www.benenovo.com/sitemap.xml

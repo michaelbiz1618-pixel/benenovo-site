@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#0A3A5A" />
-    <title>Supplier Verification & Evidence Review | BENENOVO</title>
+    <title>Supplier Verification &amp; Evidence Review | BENENOVO</title>
     <meta
       name="description"
       content="BENENOVO supplier verification combines traceable public evidence, document review, and scoped physical-node confirmation for cross-border manufacturing decisions."
@@ -16,7 +16,7 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Supplier Verification & Evidence Review | BENENOVO"
+      content="Supplier Verification &amp; Evidence Review | BENENOVO"
     />
     <meta
       property="og:description"
@@ -26,66 +26,187 @@
       property="og:url"
       content="https://www.benenovo.com/supplier-verification.html"
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content="BENENOVO Supply Chain" />
+    <meta
+      property="og:image"
+      content="https://www.benenovo.com/assets/benenovo-og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Supplier Verification & Evidence Review | BENENOVO"
+      content="Supplier Verification &amp; Evidence Review | BENENOVO"
     />
     <meta
       name="twitter:description"
       content="BENENOVO supplier verification combines traceable public evidence, document review, and scoped physical-node confirmation for cross-border manufacturing decisions."
     />
+    <meta
+      name="twitter:image"
+      content="https://www.benenovo.com/assets/benenovo-og-image.png"
+    />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="assets/fonts.css" />
     <link rel="stylesheet" href="assets/service-pages.css" />
     <script src="assets/gdpr.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Supplier Verification and Evidence Review",
-        "description": "Evidence-led verification of supplier identity, operating claims, critical-node exposure, and change visibility for cross-border manufacturing decisions.",
-        "provider": {
-          "@type": "Organization",
-          "name": "BENENOVO Supply Chain",
-          "url": "https://www.benenovo.com/"
-        },
-        "areaServed": "Global",
-        "url": "https://www.benenovo.com/supplier-verification.html"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.benenovo.com/#organization",
+            "name": "BENENOVO Supply Chain",
+            "legalName": "BENENOVO Corp.",
+            "url": "https://www.benenovo.com/",
+            "logo": "https://www.benenovo.com/assets/favicon.svg",
+            "sameAs": ["https://www.linkedin.com/company/benenovo-corp"],
+            "founder": { "@id": "https://michaelbao.io/#person" },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Beijing",
+              "addressCountry": "CN"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "service@supply.benenovo.com",
+              "availableLanguage": ["English", "Chinese"]
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://michaelbao.io/#person",
+            "name": "Michael Bao",
+            "jobTitle": "Founder & Chief Supply Chain Architect",
+            "url": "https://michaelbao.io/",
+            "sameAs": ["https://www.linkedin.com/in/michael-bao-benenovo"],
+            "worksFor": { "@id": "https://www.benenovo.com/#organization" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.benenovo.com/#website",
+            "url": "https://www.benenovo.com/",
+            "name": "BENENOVO Supply Chain",
+            "publisher": { "@id": "https://www.benenovo.com/#organization" }
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.benenovo.com/#service",
+            "name": "BENENOVO Supply Chain",
+            "url": "https://www.benenovo.com/",
+            "provider": { "@id": "https://www.benenovo.com/#organization" },
+            "areaServed": "Global",
+            "serviceType": [
+              "Strategic Vendor Architecture",
+              "OEM Node Isolation",
+              "Scale-Up Readiness",
+              "Supplier Verification and Evidence Review",
+              "Cross-Border OEM Governance"
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://www.benenovo.com/supplier-verification.html#service",
+            "name": "Supplier Verification and Evidence Review",
+            "serviceType": "Evidence-Led Supplier Review",
+            "description": "Evidence-led verification of supplier identity, operating claims, critical-node exposure, and change visibility for cross-border manufacturing decisions.",
+            "provider": { "@id": "https://www.benenovo.com/#organization" },
+            "areaServed": "Global",
+            "url": "https://www.benenovo.com/supplier-verification.html"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.benenovo.com/supplier-verification.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.benenovo.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Supplier Verification & Evidence Review",
+                "item": "https://www.benenovo.com/supplier-verification.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.benenovo.com/supplier-verification.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Why is holding a valid ISO or GMP certificate not enough to qualify a supplier?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A certificate verifies a defined scope, site address, and audit snapshot—not whether your specific SKU, current sub-tier ingredient source, or recent equipment change sits inside that scope. Evidence review ties each document strictly to the claim and operating node it actually supports."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens when a supplier claim cannot be verified from available documents?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Unverified claims stay flagged as open gaps in the evidence ledger rather than being upgraded to assumptions. Depending on risk severity, the decision brief recommends scoped confirmation—such as targeted document requests, physical node inspection, or accredited third-party testing—before purchase orders commit."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
   <body>
-    <nav class="service-nav">
+    <nav class="service-nav" aria-label="Primary navigation">
       <div class="service-nav__inner">
-        <a class="brand" href="index.html" aria-label="BENENOVO Supply Chain home"
-          ><span class="brand__main">BENENOVO</span><span class="brand__sub">Supply Chain</span></a
-        ><a class="nav-link" href="index.html#contact"
-          >Initiate Baseline Review</a
-        >
+        <a class="brand" href="index.html" aria-label="BENENOVO Supply Chain home">
+          <span class="brand__main">BENENOVO</span>
+          <span class="brand__sub">Supply Chain</span>
+        </a>
+        <div class="service-nav__links">
+          <a class="nav-item" href="index.html#protocols">Protocols</a>
+          <a class="nav-item" href="cross-border-oem-governance.html">OEM Governance</a>
+          <a class="nav-item" href="methodology-faq.html">FAQ</a>
+          <a class="nav-link" href="index.html#contact">Initiate Baseline Review</a>
+        </div>
       </div>
     </nav>
+
     <header class="service-hero">
       <div class="service-main">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Supplier Verification &amp; Evidence Review</li>
+        </ol>
         <p class="eyebrow">Protocol 04 // Evidence-Led Supplier Review</p>
         <h1>Supplier Verification &amp; Evidence Review</h1>
         <p>
           Turn supplier claims into a traceable decision record before they
           become a production dependency.
         </p>
+        <p class="meta-row">Last updated: December 27, 2026 &middot; BENENOVO Supply Chain</p>
       </div>
     </header>
+
     <main class="service-main">
-      <section class="direct-answer">
-        <h2>Direct answer</h2>
+      <section class="direct-answer" aria-labelledby="executive-definition">
+        <p class="direct-answer__label">Executive Definition</p>
+        <h2 id="executive-definition">Direct answer</h2>
         <p>
-          This service tests whether the identity, operating claims,
-          critical-node exposure, and change visibility of a prospective or
-          active supplier are sufficiently evidenced for the decision at hand.
-          It combines traceable public information, supplied documentation, and
-          scoped confirmation activity.
+          Supplier Verification &amp; Evidence Review tests whether a
+          prospective or active supplier's identity, operating claims, sub-tier
+          exposure, and change visibility are evidenced well enough for the
+          decision ahead. Combining traceable public records, supplied
+          documentation, and scoped confirmation activity, it separates verified
+          facts from unverified assumptions before qualification, transfer, or
+          release.
         </p>
       </section>
+
       <section class="section">
         <h2 class="section-title">When it applies</h2>
         <div class="grid">
@@ -119,12 +240,55 @@
           </article>
         </div>
       </section>
+
+      <section class="section">
+        <h2 class="section-title">Evidence classification ledger</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Evidence Tier</th>
+                <th scope="col">Definition</th>
+                <th scope="col">Typical Source</th>
+                <th scope="col">Decision Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Verified</th>
+                <td>Confirmed directly against an official registry, primary certificate record, or scoped physical confirmation.</td>
+                <td>Official licensing database, live certificate check, inspected line log.</td>
+                <td>Supports qualification within exact stated scope and date.</td>
+              </tr>
+              <tr>
+                <th scope="row">Disclosed</th>
+                <td>Provided directly by the supplier or partner, pending independent cross-check.</td>
+                <td>Commercial deck, supplied PDF certificate, self-completed questionnaire.</td>
+                <td>Useful baseline context; requires verification on critical claims.</td>
+              </tr>
+              <tr>
+                <th scope="row">Inferred</th>
+                <td>Structured operational judgment drawn from adjacent records or industry constraints.</td>
+                <td>Capacity mismatch clues, indirect export history, upstream market pattern.</td>
+                <td>Flags targeted questions; never recorded as established fact.</td>
+              </tr>
+              <tr>
+                <th scope="row">Open Gap</th>
+                <td>Required evidence is missing, expired, mismatched in scope, or unobtainable.</td>
+                <td>Expired audit scope, unnamed sub-tier mill, missing test method ID.</td>
+                <td>Triggers hold, conditional approval, or escalation prior to PO.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <section class="section">
         <h2 class="section-title">Method outputs</h2>
         <ol class="list">
           <li>
             An evidence ledger distinguishing verified, disclosed, inferred, and
-            unverified claims.
+            open-gap claims.
           </li>
           <li>
             A node map showing the dependencies that can affect the specific
@@ -148,17 +312,35 @@
           </p>
         </div>
       </section>
+
+      <section class="section" aria-labelledby="verification-faq">
+        <h2 class="section-title" id="verification-faq">Frequently asked questions</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <span class="faq-tag">Certificate Scope</span>
+            <h3>Why is holding a valid ISO or GMP certificate not enough to qualify a supplier?</h3>
+            <p>A certificate verifies a defined scope, site address, and audit snapshot—not whether your specific SKU, current sub-tier ingredient source, or recent equipment change sits inside that scope. Evidence review ties each document strictly to the claim and operating node it actually supports.</p>
+          </article>
+          <article class="faq-item">
+            <span class="faq-tag">Handling Uncertainty</span>
+            <h3>What happens when a supplier claim cannot be verified from available documents?</h3>
+            <p>Unverified claims stay flagged as open gaps in the evidence ledger rather than being upgraded to assumptions. Depending on risk severity, the decision brief recommends scoped confirmation—such as targeted document requests, physical node inspection, or accredited third-party testing—before purchase orders commit.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="section">
         <div class="boundary">
           <h2>Scope boundary</h2>
           <p>
-            Evidence review is not a substitute for legal due
-            diligence, regulatory approval, laboratory testing, or a guarantee
-            of supplier performance. BENENOVO does not present unverified
-            findings as fact.
+            Evidence review is operational diligence, separate from legal due
+            diligence, regulatory approval, accredited laboratory testing, or
+            performance guarantees. Unverified findings stay labeled as open
+            gaps until substantiated.
           </p>
         </div>
       </section>
+
       <section class="cta">
         <h2>Replace assumption with a decision record.</h2>
         <p>
@@ -167,17 +349,35 @@
         </p>
         <a class="button" href="index.html#contact">Initiate Baseline Review</a>
       </section>
+
       <p class="related">
-        <a href="strategic-vendor-architecture.html"
-          >Strategic Vendor Architecture</a
-        >
-        · <a href="oem-node-isolation.html">OEM Node Isolation</a> ·
-        <a href="scale-up-readiness.html">Scale-Up Readiness</a>
+        <a href="strategic-vendor-architecture.html">Strategic Vendor Architecture</a> &middot;
+        <a href="oem-node-isolation.html">OEM Node Isolation</a> &middot;
+        <a href="scale-up-readiness.html">Scale-Up Readiness</a> &middot;
+        <a href="cross-border-oem-governance.html">Cross-Border OEM Governance</a> &middot;
+        <a href="methodology-faq.html">Methodology FAQ</a>
       </p>
     </main>
+
     <footer class="service-footer">
-      © 2026 BENENOVO Supply Chain. Execution architecture for physical
-      manufacturing reality.
+      <div class="service-footer__inner">
+        <nav class="service-footer__nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="strategic-vendor-architecture.html">Strategic Vendor Architecture</a>
+          <a href="oem-node-isolation.html">OEM Node Isolation</a>
+          <a href="scale-up-readiness.html">Scale-Up Readiness</a>
+          <a href="supplier-verification.html">Supplier Verification</a>
+          <a href="cross-border-oem-governance.html">Cross-Border OEM Governance</a>
+          <a href="methodology-faq.html">Methodology FAQ</a>
+        </nav>
+        <div class="service-footer__meta">
+          <a href="mailto:service@supply.benenovo.com">service@supply.benenovo.com</a>
+          <a href="https://michaelbao.io/" target="_blank" rel="noopener noreferrer">Michael Bao Research</a>
+          <a href="https://www.linkedin.com/company/benenovo-corp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="index.html#contact">Baseline Review</a>
+        </div>
+        <p class="service-footer__copy">&copy; 2026 BENENOVO CORP. &middot; BEIJING &middot; CHINA</p>
+      </div>
     </footer>
   </body>
 </html>
